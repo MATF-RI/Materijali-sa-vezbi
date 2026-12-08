@@ -13,7 +13,7 @@ def read_line_of_ints(f) -> list[int]:
     return [int(x) for x in f.readline().split()]
 
 
-def read_bk_instance(file_path: str = "BildeKrarup/B/B1.1") -> tuple[np.ndarray, np.ndarray]:
+def read_bk_instance(file_path: str = "BildeKrarup/B/B1.1") -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
     with open(file_path, "r") as f:
         f.readline()
         num_resources, num_users, _ = read_line_of_ints(f)
